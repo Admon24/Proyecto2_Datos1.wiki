@@ -1,1 +1,1 @@
-![](file:///C:/Users/josea/Downloads/Diagrama%20proyecto.pdf)
+![](https://lucid.app/lucidchart/2d85e844-e266-415b-a6c8-1b9e71378f1e/edit?page=0_0&invitationId=inv_cbc62513-ab13-4397-9262-14bd37a7fe17#)
