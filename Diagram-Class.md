@@ -1,1 +1,1 @@
-![](https://lucid.app/lucidchart/2d85e844-e266-415b-a6c8-1b9e71378f1e/edit?page=0_0&invitationId=inv_cbc62513-ab13-4397-9262-14bd37a7fe17#)
+![](![Diagrama proyecto](https://user-images.githubusercontent.com/89404221/140200052-0466d9cd-047c-4ae3-b924-095f872e5771.png))![]
